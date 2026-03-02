@@ -1,0 +1,49 @@
+[
+    {
+        "nombre": "Matemáticas",
+        "categoria": "Ciencias",
+        "nivel": "Básico",
+        "precio": 100.000,
+        "duracion": "3 meses",
+        "instructor":{
+            "nombre": "Dr. Juan Pérez",
+            "correo": "Juanperez@gmail.com",
+            "telefono": "123456789"
+        }
+    },
+    {
+        "nombre": "Física",
+        "categoria": "Ciencias",
+        "nivel": "Intermedio",
+        "precio": 150.000,
+        "duracion": "4 meses",
+        "instructor":{
+            "nombre": "Dra. Ana Gómez",
+            "correo": "anagomez@gmail.com",
+            "telefono": "987654321"
+        }
+    },
+    {
+        "nombre": "Química",
+        "categoria": "Ciencias",
+        "nivel": "Avanzado",
+        "precio": 200.000,
+        "duracion": "5 meses",
+        "instructor":{
+            "nombre": "Dr. Carlos Rodríguez",
+            "correo": "carlosrodriguez@gmail.com"
+        }
+    },
+    {
+        "nombre": "Calculo",
+        "categoria": "Matemáticas",
+        "nivel": "Intermedio",
+        "precio": 120.000,
+        "duracion": "4 meses",
+        "instructor":{
+            "nombre": "Dra. Laura Martínez",
+            "correo": "lauramartinez@gmail.com",
+            "telefono": "555123456"
+        }
+    }
+]

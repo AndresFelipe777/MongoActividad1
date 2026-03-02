@@ -1,0 +1,60 @@
+[
+    {
+    "nombre": "juan",
+    "documento": "123456789",
+    "correo": "juan@gmail.com",
+    "edad": 30,
+    "departamento": "Cauca",
+    "codigo": "123456710",
+    "cursos": ["Matemáticas", "Física", "Química"],
+    "direccion": {
+        "calle": "calle 123 Cuy",
+        "ciudad": "Popayan",
+        "pais": "Colombia"
+    }
+
+},
+
+{
+    "nombre": "Andres",
+    "documento": "987654321",
+    "correo": "andres@gmail.com",
+    "edad": 25,
+    "departamento": "Cauca",
+    "codigo": "123456788",
+    "cursos": ["Matemáticas", "Calculo", "Química"],
+    "direccion": {
+        "calle": "calle 123 Norte",
+        "ciudad": "Popayan",
+        "pais": "Colombia"
+    }
+},
+{
+    "nombre": "guzman",
+    "documento": "1234509876",
+    "correo": "guzman@gmail.com",
+    "edad": 30,
+    "departamento": "Cauca",
+    "codigo": "123456799",
+    "cursos": ["Calculo", "Química"],
+    "direccion": {
+        "calle": "calle 76 Norte 16",
+        "ciudad": "Popayan",
+        "pais": "Colombia"
+    }
+},
+{
+    "nombre": "Moncada",
+    "documento": "0987651234",
+    "correo": "moncada@gmail.com",
+    "edad": 30,
+    "departamento": "Cauca",
+    "codigo": "123456777",
+    "cursos": ["Física", "Calculo"],
+    "direccion": {
+        "calle": "calle 76 Norte 16",
+        "ciudad": "Popayan",
+        "pais": "Colombia"
+    }
+}
+]

@@ -1,0 +1,47 @@
+[
+    {
+        "documento": "123456789",
+        "curso": ["Matematicas", "Física", "Química"],
+        "fecha_inscripcion": "2024-01-15",
+        "estado": "Activo",
+        "pago":{
+            "monto": 450.000,
+            "fecha_pago": "2024-01-10",
+            "metodo_pago": "Tarjeta de Credito"
+        }
+    },
+    
+    {
+        "documento": "987654321",
+        "curso": ["Física", "Calculo", "Química"],
+        "fecha_inscripcion": "2024-02-20",
+        "estado": "Activo",
+        "pago":{
+            "monto": 420.000,
+            "fecha_pago": "2024-02-15",
+            "metodo_pago": "Nequi"
+        }
+    },
+    {
+        "documento": "1234509876",
+        "curso": ["Calculo", "Química"],
+        "fecha_inscripcion": "2024-03-10",
+        "estado": "Activo",
+        "pago":{
+            "monto": 320.000,
+            "fecha_pago": "2024-03-05",
+            "metodo_pago": "Efectivo"
+        }
+    },
+    {
+        "documento": "0987651234",
+        "curso": ["Física", "Calculo"],
+        "fecha_inscripcion": "2024-04-05",
+        "estado": "Activo",
+        "pago":{
+            "monto": 270.000,
+            "fecha_pago": "2024-04-01",
+            "metodo_pago": "Nequi"
+        }
+    }
+]

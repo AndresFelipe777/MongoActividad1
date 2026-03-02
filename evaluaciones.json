@@ -1,0 +1,30 @@
+[
+    {
+        "nombre": "juan",
+        "documento": "123456789",
+        "correo": "juan@gmail.com",
+        "edad": 30,
+        "nota": 4.5
+    },
+    {
+        "nombre": "Andres",
+        "documento": "987654321",
+        "correo": "andres@gmail.com",
+        "edad": 25,
+        "nota": 3.8
+    },
+    {
+        "nombre": "guzman",
+        "documento": "1234509876",
+        "correo": "guzman@gmail.com",
+        "edad": 30,
+        "nota": 4.2
+    },
+    {
+        "nombre": "Moncada",
+        "documento": "0987651234",
+        "correo": "moncada@gmail.com",
+        "edad": 30,
+        "nota": 4.0
+    }
+]
